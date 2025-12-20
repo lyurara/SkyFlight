@@ -1,0 +1,41 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #050505;
+  color: white;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* 确保 Canvas 正确填充 */
+canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+}
+
+/* 确保地图容器正确填充 */
+#amap-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* 防止滚动条 */
+body {
+  overflow: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+

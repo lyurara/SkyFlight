@@ -1,0 +1,7 @@
+{
+  "name": "飞跃世界 御剑飞行 · SkySword",
+  "description": "通过 AI 动作捕捉控制的沉浸式 WebGL 飞行体验。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
